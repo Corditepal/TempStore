@@ -19,6 +19,7 @@ public class SecurityConfig {
     public SecurityFilterChain filterChain(HttpSecurity http) throws Exception {
         http
                 .csrf(csrf -> csrf.disable())
+                .cors(cors -> {}) // 启用 CORS（使用 CorsConfig 中的配置）
                 .authorizeHttpRequests(auth -> auth
                         // 允许 swagger 访问
                         .requestMatchers(

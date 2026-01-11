@@ -50,7 +50,7 @@ public class AuthService {
         String email = jwtService.extractEmail(token); // 需在 JwtService 中实现
         if (email == null || email.isEmpty()) return null;
 
-        // 根据邮箱查询用户
-        return userRepository.findByEmail(email).orElse(null);
+        // 根据邮箱查询用户（包含角色信息，用于管理员权限验证）
+        return userRepository.findWithRolesByEmail(email).orElse(null);
     }
 }

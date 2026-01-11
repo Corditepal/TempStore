@@ -26,7 +26,8 @@ public interface SearchConvert {
 
         vo.setNoteId(map.get("id") != null ? Long.valueOf(map.get("id").toString()) : null);
         vo.setTitle((String) map.get("title"));
-        vo.setContentSummary((String) map.get("content_summary")); // 对应 VO 字段
+        // 修复：ES 中的字段名是 contentSummary，不是 content_summary
+        vo.setContentSummary((String) map.get("contentSummary"));
         vo.setAuthorName((String) map.get("authorName"));
 
         // 统计字段，null 默认 0

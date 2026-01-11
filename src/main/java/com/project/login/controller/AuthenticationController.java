@@ -28,6 +28,7 @@ public class AuthenticationController {
     private final AuthService authService;
     private final UserService userService;
     private final EmailService emailService;
+    private final org.springframework.security.crypto.password.PasswordEncoder passwordEncoder;
 
     // --- 1) 登录 ---
     @Operation(summary = "User login")
@@ -88,19 +89,38 @@ public class AuthenticationController {
                 return ResponseEntity.status(401).body(Map.of("error", "Token 无效或已过期"));
             }
 
-            Map<String, Object> result = Map.of(
-                    "id", user.getId(),
-                    "username", user.getUsername(),
-                    "email", user.getEmail(),
-                    "studentNumber", user.getStudentNumber() == null ? "" : user.getStudentNumber(), // 防止 null
-                    "enabled", user.isEnabled()
-            );
+            // 检查是否为管理员
+            boolean isAdmin = user.getRoles() != null && 
+                    user.getRoles().stream().anyMatch(r -> "ADMIN".equalsIgnoreCase(r.getName()));
+
+            Map<String, Object> result = new java.util.HashMap<>();
+            result.put("id", user.getId());
+            result.put("username", user.getUsername());
+            result.put("email", user.getEmail());
+            result.put("studentNumber", user.getStudentNumber() == null ? "" : user.getStudentNumber());
+            result.put("enabled", user.isEnabled());
+            result.put("isAdmin", isAdmin);
 
             return ResponseEntity.ok(result);
 
         } catch (Exception e) {
             return ResponseEntity.status(401).body(Map.of("error", "Token 解析失败"));
         }
+    }
+
+    // --- 临时工具：生成 BCrypt 哈希（仅用于开发测试） ---
+    @Operation(summary = "Generate BCrypt hash for password (dev only)")
+    @PostMapping("/dev/generate-hash")
+    public ResponseEntity<?> generateHash(@RequestBody Map<String, String> request) {
+        String password = request.get("password");
+        if (password == null || password.isEmpty()) {
+            return ResponseEntity.badRequest().body(Map.of("error", "密码不能为空"));
+        }
+        String hash = passwordEncoder.encode(password);
+        return ResponseEntity.ok(Map.of(
+            "password", password,
+            "bcryptHash", hash
+        ));
     }
 
 }

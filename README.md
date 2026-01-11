@@ -21,14 +21,39 @@
 
 ### 2. 启动项目
 
+#### 方式一：一键启动（推荐）
+
+```bash
+# 启动项目（同时启动前端和后端）
+./start.sh
+
+# 停止项目
+./stop.sh
+```
+
+#### 方式二：分别启动
+
+**启动后端：**
 ```bash
 ./gradlew bootRun
 ```
 
-### 3. 访问 API 文档
+**启动前端：**
+```bash
+cd admin-frontend
+npm install  # 首次运行需要安装依赖
+npm run dev
+```
 
-启动成功后，访问 Swagger UI：
-- http://localhost:8080/swagger-ui.html
+### 3. 访问应用
+
+**后端 API 文档：**
+- Swagger UI: http://localhost:8080/swagger-ui.html
+
+**前端管理后台：**
+- 管理后台: http://localhost:3000
+
+> 📖 详细启动说明请查看：[项目启动指南.md](项目启动指南.md)
 
 ## 📚 详细文档
 
