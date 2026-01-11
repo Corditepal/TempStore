@@ -1,0 +1,857 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by net.rubygrapefruit.platform.internal.NativeLibraryLoader in an unnamed module (file:/Users/cnz/.gradle/wrapper/dists/gradle-9.2.0-bin/11i5gvueggl8a5cioxuftxrik/gradle-9.2.0/lib/native-platform-0.22-milestone-29.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+
+> Task :compileJava
+注: /Users/cnz/Desktop/Programming/Login_api/src/main/java/com/project/login/convert/SearchConvert.java使用了未经检查或不安全的操作。
+注: 有关详细信息, 请使用 -Xlint:unchecked 重新编译。
+Management of bidirectional association persistent attributes is deprecated and will be removed. Set the value to 'false' to get rid of this warning
+
+> Task :processResources
+> Task :classes
+> Task :resolveMainClassName
+
+> Task :bootRun
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.1)
+
+2025-12-26T08:58:42.329+08:00  INFO 96146 --- [booklore-api] [           main] com.project.login.LoginApplication       : Starting LoginApplication using Java 25.0.1 with PID 96146 (/Users/cnz/Desktop/Programming/Login_api/build/classes/java/main started by cnz in /Users/cnz/Desktop/Programming/Login_api)
+2025-12-26T08:58:42.330+08:00  INFO 96146 --- [booklore-api] [           main] com.project.login.LoginApplication       : No active profile set, falling back to 1 default profile: "default"
+2025-12-26T08:58:42.797+08:00  INFO 96146 --- [booklore-api] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2025-12-26T08:58:42.798+08:00  INFO 96146 --- [booklore-api] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Elasticsearch repositories in DEFAULT mode.
+2025-12-26T08:58:42.811+08:00  INFO 96146 --- [booklore-api] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.project.login.repository.CommentRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-12-26T08:58:42.847+08:00  INFO 96146 --- [booklore-api] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.project.login.repository.NoteSpaceRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-12-26T08:58:42.847+08:00  INFO 96146 --- [booklore-api] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.project.login.repository.NotebookRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-12-26T08:58:42.848+08:00  INFO 96146 --- [booklore-api] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.project.login.repository.RoleRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-12-26T08:58:42.848+08:00  INFO 96146 --- [booklore-api] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.project.login.repository.TagRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-12-26T08:58:42.848+08:00  INFO 96146 --- [booklore-api] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.project.login.repository.UserRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-12-26T08:58:42.848+08:00  INFO 96146 --- [booklore-api] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.project.login.repository.VerificationTokenRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-12-26T08:58:42.855+08:00  INFO 96146 --- [booklore-api] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 55 ms. Found 1 Elasticsearch repository interface.
+2025-12-26T08:58:42.857+08:00  INFO 96146 --- [booklore-api] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2025-12-26T08:58:42.858+08:00  INFO 96146 --- [booklore-api] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Reactive Elasticsearch repositories in DEFAULT mode.
+2025-12-26T08:58:42.861+08:00  INFO 96146 --- [booklore-api] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Reactive Elasticsearch - Could not safely identify store assignment for repository candidate interface com.project.login.repository.CommentRepository; If you want this repository to be a Reactive Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ReactiveElasticsearchRepository
+2025-12-26T08:58:42.862+08:00  INFO 96146 --- [booklore-api] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Reactive Elasticsearch - Could not safely identify store assignment for repository candidate interface com.project.login.repository.NoteSpaceRepository; If you want this repository to be a Reactive Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ReactiveElasticsearchRepository
+2025-12-26T08:58:42.862+08:00  INFO 96146 --- [booklore-api] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Reactive Elasticsearch - Could not safely identify store assignment for repository candidate interface com.project.login.repository.NotebookRepository; If you want this repository to be a Reactive Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ReactiveElasticsearchRepository
+2025-12-26T08:58:42.862+08:00  INFO 96146 --- [booklore-api] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Reactive Elasticsearch - Could not safely identify store assignment for repository candidate interface com.project.login.repository.RoleRepository; If you want this repository to be a Reactive Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ReactiveElasticsearchRepository
+2025-12-26T08:58:42.862+08:00  INFO 96146 --- [booklore-api] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Reactive Elasticsearch - Could not safely identify store assignment for repository candidate interface com.project.login.repository.TagRepository; If you want this repository to be a Reactive Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ReactiveElasticsearchRepository
+2025-12-26T08:58:42.862+08:00  INFO 96146 --- [booklore-api] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Reactive Elasticsearch - Could not safely identify store assignment for repository candidate interface com.project.login.repository.UserRepository; If you want this repository to be a Reactive Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ReactiveElasticsearchRepository
+2025-12-26T08:58:42.862+08:00  INFO 96146 --- [booklore-api] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Reactive Elasticsearch - Could not safely identify store assignment for repository candidate interface com.project.login.repository.VerificationTokenRepository; If you want this repository to be a Reactive Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ReactiveElasticsearchRepository
+2025-12-26T08:58:42.862+08:00  INFO 96146 --- [booklore-api] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 3 ms. Found 0 Reactive Elasticsearch repository interfaces.
+2025-12-26T08:58:42.864+08:00  INFO 96146 --- [booklore-api] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2025-12-26T08:58:42.865+08:00  INFO 96146 --- [booklore-api] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-26T08:58:42.869+08:00  INFO 96146 --- [booklore-api] [           main] .RepositoryConfigurationExtensionSupport : Spring Data JPA - Could not safely identify store assignment for repository candidate interface com.project.login.repository.NoteRepository; If you want this repository to be a JPA repository, consider annotating your entities with one of these annotations: jakarta.persistence.Entity, jakarta.persistence.MappedSuperclass (preferred), or consider extending one of the following types with your repository: org.springframework.data.jpa.repository.JpaRepository
+2025-12-26T08:58:42.874+08:00  INFO 96146 --- [booklore-api] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 7 ms. Found 7 JPA repository interfaces.
+2025-12-26T08:58:42.877+08:00  INFO 96146 --- [booklore-api] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2025-12-26T08:58:42.877+08:00  INFO 96146 --- [booklore-api] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data MongoDB repositories in DEFAULT mode.
+2025-12-26T08:58:42.880+08:00  INFO 96146 --- [booklore-api] [           main] .RepositoryConfigurationExtensionSupport : Spring Data MongoDB - Could not safely identify store assignment for repository candidate interface com.project.login.repository.CommentRepository; If you want this repository to be a MongoDB repository, consider annotating your entities with one of these annotations: org.springframework.data.mongodb.core.mapping.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.mongodb.repository.MongoRepository
+2025-12-26T08:58:42.880+08:00  INFO 96146 --- [booklore-api] [           main] .RepositoryConfigurationExtensionSupport : Spring Data MongoDB - Could not safely identify store assignment for repository candidate interface com.project.login.repository.NoteRepository; If you want this repository to be a MongoDB repository, consider annotating your entities with one of these annotations: org.springframework.data.mongodb.core.mapping.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.mongodb.repository.MongoRepository
+2025-12-26T08:58:42.880+08:00  INFO 96146 --- [booklore-api] [           main] .RepositoryConfigurationExtensionSupport : Spring Data MongoDB - Could not safely identify store assignment for repository candidate interface com.project.login.repository.NoteSpaceRepository; If you want this repository to be a MongoDB repository, consider annotating your entities with one of these annotations: org.springframework.data.mongodb.core.mapping.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.mongodb.repository.MongoRepository
+2025-12-26T08:58:42.880+08:00  INFO 96146 --- [booklore-api] [           main] .RepositoryConfigurationExtensionSupport : Spring Data MongoDB - Could not safely identify store assignment for repository candidate interface com.project.login.repository.NotebookRepository; If you want this repository to be a MongoDB repository, consider annotating your entities with one of these annotations: org.springframework.data.mongodb.core.mapping.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.mongodb.repository.MongoRepository
+2025-12-26T08:58:42.880+08:00  INFO 96146 --- [booklore-api] [           main] .RepositoryConfigurationExtensionSupport : Spring Data MongoDB - Could not safely identify store assignment for repository candidate interface com.project.login.repository.RoleRepository; If you want this repository to be a MongoDB repository, consider annotating your entities with one of these annotations: org.springframework.data.mongodb.core.mapping.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.mongodb.repository.MongoRepository
+2025-12-26T08:58:42.880+08:00  INFO 96146 --- [booklore-api] [           main] .RepositoryConfigurationExtensionSupport : Spring Data MongoDB - Could not safely identify store assignment for repository candidate interface com.project.login.repository.TagRepository; If you want this repository to be a MongoDB repository, consider annotating your entities with one of these annotations: org.springframework.data.mongodb.core.mapping.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.mongodb.repository.MongoRepository
+2025-12-26T08:58:42.880+08:00  INFO 96146 --- [booklore-api] [           main] .RepositoryConfigurationExtensionSupport : Spring Data MongoDB - Could not safely identify store assignment for repository candidate interface com.project.login.repository.UserRepository; If you want this repository to be a MongoDB repository, consider annotating your entities with one of these annotations: org.springframework.data.mongodb.core.mapping.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.mongodb.repository.MongoRepository
+2025-12-26T08:58:42.880+08:00  INFO 96146 --- [booklore-api] [           main] .RepositoryConfigurationExtensionSupport : Spring Data MongoDB - Could not safely identify store assignment for repository candidate interface com.project.login.repository.VerificationTokenRepository; If you want this repository to be a MongoDB repository, consider annotating your entities with one of these annotations: org.springframework.data.mongodb.core.mapping.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.mongodb.repository.MongoRepository
+2025-12-26T08:58:42.880+08:00  INFO 96146 --- [booklore-api] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 2 ms. Found 0 MongoDB repository interfaces.
+2025-12-26T08:58:42.885+08:00  INFO 96146 --- [booklore-api] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2025-12-26T08:58:42.885+08:00  INFO 96146 --- [booklore-api] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-12-26T08:58:42.891+08:00  INFO 96146 --- [booklore-api] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.project.login.repository.CommentRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-12-26T08:58:42.891+08:00  INFO 96146 --- [booklore-api] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.project.login.repository.NoteRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-12-26T08:58:42.891+08:00  INFO 96146 --- [booklore-api] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.project.login.repository.NoteSpaceRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-12-26T08:58:42.891+08:00  INFO 96146 --- [booklore-api] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.project.login.repository.NotebookRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-12-26T08:58:42.891+08:00  INFO 96146 --- [booklore-api] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.project.login.repository.RoleRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-12-26T08:58:42.891+08:00  INFO 96146 --- [booklore-api] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.project.login.repository.TagRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-12-26T08:58:42.891+08:00  INFO 96146 --- [booklore-api] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.project.login.repository.UserRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-12-26T08:58:42.891+08:00  INFO 96146 --- [booklore-api] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.project.login.repository.VerificationTokenRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-12-26T08:58:42.891+08:00  INFO 96146 --- [booklore-api] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 2 ms. Found 0 Redis repository interfaces.
+2025-12-26T08:58:43.119+08:00  INFO 96146 --- [booklore-api] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-12-26T08:58:43.126+08:00  INFO 96146 --- [booklore-api] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-26T08:58:43.126+08:00  INFO 96146 --- [booklore-api] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.42]
+2025-12-26T08:58:43.149+08:00  INFO 96146 --- [booklore-api] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-26T08:58:43.149+08:00  INFO 96146 --- [booklore-api] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 803 ms
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+2025-12-26T08:58:43.249+08:00  INFO 96146 --- [booklore-api] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-26T08:58:43.390+08:00  INFO 96146 --- [booklore-api] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3d7caf9c
+2025-12-26T08:58:43.391+08:00  INFO 96146 --- [booklore-api] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-26T08:58:43.412+08:00  INFO 96146 --- [booklore-api] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:mysql://localhost:3306/ebook_platform?useUnicode=true&characterEncoding=utf8&serverTimezone=UTC (MySQL 9.5)
+2025-12-26T08:58:43.421+08:00  WARN 96146 --- [booklore-api] [           main] o.f.c.internal.database.base.Database    : Flyway upgrade recommended: MySQL 9.5 is newer than this version of Flyway and support has not been tested. The latest supported version of MySQL is 9.4.
+2025-12-26T08:58:43.433+08:00  INFO 96146 --- [booklore-api] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 3 migrations (execution time 00:00.009s)
+2025-12-26T08:58:43.443+08:00  INFO 96146 --- [booklore-api] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema `ebook_platform`: 5
+2025-12-26T08:58:43.443+08:00 ERROR 96146 --- [booklore-api] [           main] o.f.core.internal.command.DbMigrate      : Schema `ebook_platform` has version 5, but no migration could be resolved in the configured locations !
+2025-12-26T08:58:43.444+08:00  INFO 96146 --- [booklore-api] [           main] o.f.core.internal.command.DbMigrate      : Schema `ebook_platform` is up to date. No migration necessary.
+2025-12-26T08:58:43.478+08:00  INFO 96146 --- [booklore-api] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-26T08:58:43.501+08:00  INFO 96146 --- [booklore-api] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 7.1.3.Final
+2025-12-26T08:58:43.629+08:00  INFO 96146 --- [booklore-api] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-26T08:58:43.662+08:00  INFO 96146 --- [booklore-api] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/ebook_platform?useUnicode=true&characterEncoding=utf8&serverTimezone=UTC]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 9.5
+	Default catalog/schema: ebook_platform/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-26T08:58:43.983+08:00  INFO 96146 --- [booklore-api] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-26T08:58:43.984+08:00  INFO 96146 --- [booklore-api] [           main] org.hibernate.orm.jdbc.batch             : HHH100501: Automatic JDBC statement batching enabled (maximum batch size 500)
+2025-12-26T08:58:43.985+08:00  INFO 96146 --- [booklore-api] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-26T08:58:44.066+08:00  INFO 96146 --- [booklore-api] [           main] o.s.d.j.r.query.QueryEnhancerFactory     : JSqlParser is in classpath; If applicable, JSqlParser will be used.
+2025-12-26T08:58:44.066+08:00  INFO 96146 --- [booklore-api] [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-12-26T08:58:44.480+08:00  INFO 96146 --- [booklore-api] [           main] com.project.login.config.MinioConfig     : Bucket 'notesharing' already exists
+2025-12-26T08:58:44.546+08:00  INFO 96146 --- [booklore-api] [           main] c.p.l.s.sensitive.FastFilterService      : Sensitive filter initialized. Loaded 610 keywords.
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::allocateMemory has been called by io.netty.util.internal.PlatformDependent0$2 (file:/Users/cnz/.gradle/caches/modules-2/files-2.1/io.netty/netty-common/4.1.122.Final/69c279440faa94ad5f5b498a73a90d209f821536/netty-common-4.1.122.Final.jar)
+WARNING: Please consider reporting this to the maintainers of class io.netty.util.internal.PlatformDependent0$2
+WARNING: sun.misc.Unsafe::allocateMemory will be removed in a future release
+2025-12-26T08:58:45.051+08:00  INFO 96146 --- [booklore-api] [           main] org.mongodb.driver.client                : MongoClient with metadata {"driver": {"name": "mongo-java-driver|sync|spring-boot", "version": "5.5.1"}, "os": {"type": "Darwin", "name": "Mac OS X", "architecture": "aarch64", "version": "15.6.1"}, "platform": "Java/Homebrew/25.0.1"} created with settings MongoClientSettings{readPreference=primary, writeConcern=WriteConcern{w=null, wTimeout=null ms, journal=null}, retryWrites=true, retryReads=true, readConcern=ReadConcern{level=null}, credential=null, transportSettings=null, commandListeners=[io.micrometer.core.instrument.binder.mongodb.MongoMetricsCommandListener@927e34d], codecRegistry=ProvidersCodecRegistry{codecProviders=[ValueCodecProvider{}, BsonValueCodecProvider{}, DBRefCodecProvider{}, DBObjectCodecProvider{}, DocumentCodecProvider{}, CollectionCodecProvider{}, IterableCodecProvider{}, MapCodecProvider{}, GeoJsonCodecProvider{}, GridFSFileCodecProvider{}, Jsr310CodecProvider{}, JsonObjectCodecProvider{}, BsonCodecProvider{}, EnumCodecProvider{}, com.mongodb.client.model.mql.ExpressionCodecProvider@247b411d, com.mongodb.Jep395RecordCodecProvider@688e6e6c, com.mongodb.KotlinCodecProvider@7e1e6f28]}, loggerSettings=LoggerSettings{maxDocumentLength=1000}, clusterSettings={hosts=[localhost:27017], srvServiceName=mongodb, mode=SINGLE, requiredClusterType=UNKNOWN, requiredReplicaSetName='null', serverSelector='null', clusterListeners='[]', serverSelectionTimeout='30000 ms', localThreshold='15 ms'}, socketSettings=SocketSettings{connectTimeoutMS=10000, readTimeoutMS=0, receiveBufferSize=0, proxySettings=ProxySettings{host=null, port=null, username=null, password=null}}, heartbeatSocketSettings=SocketSettings{connectTimeoutMS=10000, readTimeoutMS=10000, receiveBufferSize=0, proxySettings=ProxySettings{host=null, port=null, username=null, password=null}}, connectionPoolSettings=ConnectionPoolSettings{maxSize=100, minSize=0, maxWaitTimeMS=120000, maxConnectionLifeTimeMS=0, maxConnectionIdleTimeMS=0, maintenanceInitialDelayMS=0, maintenanceFrequencyMS=60000, connectionPoolListeners=[io.micrometer.core.instrument.binder.mongodb.MongoMetricsConnectionPoolListener@3068f882], maxConnecting=2}, serverSettings=ServerSettings{heartbeatFrequencyMS=10000, minHeartbeatFrequencyMS=500, serverMonitoringMode=AUTO, serverListeners='[]', serverMonitorListeners='[]'}, sslSettings=SslSettings{enabled=false, invalidHostNameAllowed=false, context=null}, applicationName='null', compressorList=[], uuidRepresentation=JAVA_LEGACY, serverApi=null, autoEncryptionSettings=null, dnsClient=null, inetAddressResolver=null, contextProvider=null, timeoutMS=null}
+2025-12-26T08:58:45.059+08:00  INFO 96146 --- [booklore-api] [localhost:27017] org.mongodb.driver.cluster               : Monitor thread successfully connected to server with description ServerDescription{address=localhost:27017, type=STANDALONE, cryptd=false, state=CONNECTED, ok=true, minWireVersion=0, maxWireVersion=27, maxDocumentSize=16777216, logicalSessionTimeoutMinutes=30, roundTripTimeNanos=13443042, minRoundTripTimeNanos=0}
+2025-12-26T08:58:45.118+08:00  INFO 96146 --- [booklore-api] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2025-12-26T08:58:45.483+08:00  INFO 96146 --- [booklore-api] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-12-26T08:58:45.487+08:00  INFO 96146 --- [booklore-api] [           main] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: localhost:5672
+2025-12-26T08:58:45.509+08:00  INFO 96146 --- [booklore-api] [           main] o.s.a.r.c.CachingConnectionFactory       : Created new connection: rabbitConnectionFactory#630f24a5:0/SimpleConnection@18d9ba1 [delegate=amqp://admin@127.0.0.1:5672/, localPort=51918]
+2025-12-26T08:58:45.537+08:00  INFO 96146 --- [booklore-api] [           main] com.project.login.LoginApplication       : Started LoginApplication in 3.358 seconds (process running for 3.503)
+2025-12-26T08:58:47.144+08:00  INFO 96146 --- [booklore-api] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-26T08:58:47.144+08:00  INFO 96146 --- [booklore-api] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-12-26T08:58:47.145+08:00  INFO 96146 --- [booklore-api] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-12-26T09:22:05.243+08:00  INFO 96146 --- [booklore-api] [io-8080-exec-10] c.p.login.service.minio.MinioService     : File deleted from MinIO: f4f99fbc-5783-491c-874f-3e8ea1223b0c_vue3-composition-api-guide.md
+2025-12-26T09:22:05.275+08:00  INFO 96146 --- [booklore-api] [nio-8080-exec-2] c.p.login.service.minio.MinioService     : File deleted from MinIO: b44767b2-ede4-4c4e-aaca-2bf8152dcf15_element-plus-tips.md
+2025-12-26T09:22:05.284+08:00  INFO 96146 --- [booklore-api] [ntContainer#1-1] c.p.l.s.s.NoteModerationConsumer         : 【敏感词审查】收到队列消息: payload=1
+2025-12-26T09:22:05.285+08:00 ERROR 96146 --- [booklore-api] [ntContainer#1-1] c.p.l.s.s.NoteModerationConsumer         : 【敏感词审查】处理异常: payload=1
+
+java.lang.RuntimeException: 笔记不存在
+	at com.project.login.service.sensitive.SensitiveWordServiceImpl.checkNote(SensitiveWordServiceImpl.java:61) ~[main/:na]
+	at com.project.login.service.sensitive.NoteModerationConsumer.onMessage(NoteModerationConsumer.java:29) ~[main/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[na:na]
+	at org.springframework.messaging.handler.invocation.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:169) ~[spring-messaging-6.2.8.jar:6.2.8]
+	at org.springframework.amqp.rabbit.listener.adapter.KotlinAwareInvocableHandlerMethod.doInvoke(KotlinAwareInvocableHandlerMethod.java:45) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.messaging.handler.invocation.InvocableHandlerMethod.invoke(InvocableHandlerMethod.java:119) ~[spring-messaging-6.2.8.jar:6.2.8]
+	at org.springframework.amqp.rabbit.listener.adapter.HandlerAdapter.invoke(HandlerAdapter.java:75) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.invokeHandler(MessagingMessageListenerAdapter.java:270) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.invokeHandlerAndProcessResult(MessagingMessageListenerAdapter.java:217) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.onMessage(MessagingMessageListenerAdapter.java:148) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.doInvokeListener(AbstractMessageListenerContainer.java:1694) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.actualInvokeListener(AbstractMessageListenerContainer.java:1616) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.invokeListener(AbstractMessageListenerContainer.java:1604) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.doExecuteListener(AbstractMessageListenerContainer.java:1595) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.executeListenerAndHandleException(AbstractMessageListenerContainer.java:1540) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.lambda$executeListener$8(AbstractMessageListenerContainer.java:1518) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at io.micrometer.observation.Observation.observe(Observation.java:498) ~[micrometer-observation-1.15.1.jar:1.15.1]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.executeListener(AbstractMessageListenerContainer.java:1518) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer.doReceiveAndExecute(SimpleMessageListenerContainer.java:1085) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer.receiveAndExecute(SimpleMessageListenerContainer.java:1021) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.mainLoop(SimpleMessageListenerContainer.java:1423) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.run(SimpleMessageListenerContainer.java:1324) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2025-12-26T09:22:05.295+08:00  INFO 96146 --- [booklore-api] [ntContainer#1-1] c.p.l.s.s.NoteModerationConsumer         : 【敏感词审查】收到队列消息: payload=2
+2025-12-26T09:22:05.296+08:00 ERROR 96146 --- [booklore-api] [ntContainer#1-1] c.p.l.s.s.NoteModerationConsumer         : 【敏感词审查】处理异常: payload=2
+
+java.lang.RuntimeException: 笔记不存在
+	at com.project.login.service.sensitive.SensitiveWordServiceImpl.checkNote(SensitiveWordServiceImpl.java:61) ~[main/:na]
+	at com.project.login.service.sensitive.NoteModerationConsumer.onMessage(NoteModerationConsumer.java:29) ~[main/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[na:na]
+	at org.springframework.messaging.handler.invocation.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:169) ~[spring-messaging-6.2.8.jar:6.2.8]
+	at org.springframework.amqp.rabbit.listener.adapter.KotlinAwareInvocableHandlerMethod.doInvoke(KotlinAwareInvocableHandlerMethod.java:45) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.messaging.handler.invocation.InvocableHandlerMethod.invoke(InvocableHandlerMethod.java:119) ~[spring-messaging-6.2.8.jar:6.2.8]
+	at org.springframework.amqp.rabbit.listener.adapter.HandlerAdapter.invoke(HandlerAdapter.java:75) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.invokeHandler(MessagingMessageListenerAdapter.java:270) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.invokeHandlerAndProcessResult(MessagingMessageListenerAdapter.java:217) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.onMessage(MessagingMessageListenerAdapter.java:148) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.doInvokeListener(AbstractMessageListenerContainer.java:1694) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.actualInvokeListener(AbstractMessageListenerContainer.java:1616) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.invokeListener(AbstractMessageListenerContainer.java:1604) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.doExecuteListener(AbstractMessageListenerContainer.java:1595) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.executeListenerAndHandleException(AbstractMessageListenerContainer.java:1540) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.lambda$executeListener$8(AbstractMessageListenerContainer.java:1518) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at io.micrometer.observation.Observation.observe(Observation.java:498) ~[micrometer-observation-1.15.1.jar:1.15.1]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.executeListener(AbstractMessageListenerContainer.java:1518) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer.doReceiveAndExecute(SimpleMessageListenerContainer.java:1085) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer.receiveAndExecute(SimpleMessageListenerContainer.java:1021) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.mainLoop(SimpleMessageListenerContainer.java:1423) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.run(SimpleMessageListenerContainer.java:1324) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2025-12-26T09:22:07.360+08:00  INFO 96146 --- [booklore-api] [ntContainer#1-1] c.p.l.s.s.NoteModerationConsumer         : 【敏感词审查】收到队列消息: payload=3
+2025-12-26T09:22:07.374+08:00  INFO 96146 --- [booklore-api] [pool-8-thread-1] c.p.l.s.s.SensitiveWordServiceImpl       : 【LLM审查】开始调用，文本长度: 2111
+2025-12-26T09:22:07.379+08:00  INFO 96146 --- [booklore-api] [pool-8-thread-1] c.p.l.s.s.SensitiveWordServiceImpl       : 【LLM审查】发起请求，尝试次数: 1/3
+2025-12-26T09:22:08.910+08:00  INFO 96146 --- [booklore-api] [pool-8-thread-1] c.p.l.s.s.SensitiveWordServiceImpl       : 【LLM审查】请求成功，耗时: 1536ms
+2025-12-26T09:22:08.920+08:00  INFO 96146 --- [booklore-api] [ntContainer#1-1] c.p.l.s.s.NoteModerationConsumer         : 【敏感词审查】审查完成: noteId=3, status=SAFE, risk=LOW, score=0.0, duration=1560ms
+2025-12-26T09:22:08.929+08:00  INFO 96146 --- [booklore-api] [ntContainer#1-1] c.p.l.s.s.NoteModerationConsumer         : 【敏感词审查】收到队列消息: payload=4
+2025-12-26T09:22:08.937+08:00  INFO 96146 --- [booklore-api] [pool-9-thread-1] c.p.l.s.s.SensitiveWordServiceImpl       : 【LLM审查】开始调用，文本长度: 2618
+2025-12-26T09:22:08.938+08:00  INFO 96146 --- [booklore-api] [pool-9-thread-1] c.p.l.s.s.SensitiveWordServiceImpl       : 【LLM审查】发起请求，尝试次数: 1/3
+2025-12-26T09:22:09.885+08:00  INFO 96146 --- [booklore-api] [pool-9-thread-1] c.p.l.s.s.SensitiveWordServiceImpl       : 【LLM审查】请求成功，耗时: 948ms
+2025-12-26T09:22:09.886+08:00  INFO 96146 --- [booklore-api] [ntContainer#1-1] c.p.l.s.s.NoteModerationConsumer         : 【敏感词审查】审查完成: noteId=4, status=SAFE, risk=LOW, score=0.0, duration=957ms
+2025-12-26T09:23:00.043+08:00  INFO 96146 --- [booklore-api] [ntContainer#1-1] c.p.l.s.s.NoteModerationConsumer         : 【敏感词审查】收到队列消息: payload=5
+2025-12-26T09:23:00.067+08:00  INFO 96146 --- [booklore-api] [ool-10-thread-1] c.p.l.s.s.SensitiveWordServiceImpl       : 【LLM审查】开始调用，文本长度: 2111
+2025-12-26T09:23:00.088+08:00  INFO 96146 --- [booklore-api] [ool-10-thread-1] c.p.l.s.s.SensitiveWordServiceImpl       : 【LLM审查】发起请求，尝试次数: 1/3
+2025-12-26T09:23:01.040+08:00  INFO 96146 --- [booklore-api] [ool-10-thread-1] c.p.l.s.s.SensitiveWordServiceImpl       : 【LLM审查】请求成功，耗时: 973ms
+2025-12-26T09:23:01.042+08:00  INFO 96146 --- [booklore-api] [ntContainer#1-1] c.p.l.s.s.NoteModerationConsumer         : 【敏感词审查】审查完成: noteId=5, status=SAFE, risk=LOW, score=0.0, duration=999ms
+2025-12-26T09:23:01.072+08:00  INFO 96146 --- [booklore-api] [ntContainer#1-1] c.p.l.s.s.NoteModerationConsumer         : 【敏感词审查】收到队列消息: payload=6
+2025-12-26T09:23:01.077+08:00  INFO 96146 --- [booklore-api] [ool-11-thread-1] c.p.l.s.s.SensitiveWordServiceImpl       : 【LLM审查】开始调用，文本长度: 2618
+2025-12-26T09:23:01.077+08:00  INFO 96146 --- [booklore-api] [ool-11-thread-1] c.p.l.s.s.SensitiveWordServiceImpl       : 【LLM审查】发起请求，尝试次数: 1/3
+2025-12-26T09:23:02.150+08:00  INFO 96146 --- [booklore-api] [ool-11-thread-1] c.p.l.s.s.SensitiveWordServiceImpl       : 【LLM审查】请求成功，耗时: 1073ms
+2025-12-26T09:23:02.151+08:00  INFO 96146 --- [booklore-api] [ntContainer#1-1] c.p.l.s.s.NoteModerationConsumer         : 【敏感词审查】审查完成: noteId=6, status=SAFE, risk=LOW, score=0.0, duration=1079ms
+2025-12-26T09:33:27.305+08:00  INFO 96146 --- [booklore-api] [nio-8080-exec-7] c.p.login.service.minio.MinioService     : File deleted from MinIO: 36924297-4e0a-49de-8f7f-b3ae82892432_vue3-composition-api-guide.md
+2025-12-26T09:33:27.319+08:00  INFO 96146 --- [booklore-api] [ntContainer#1-1] c.p.l.s.s.NoteModerationConsumer         : 【敏感词审查】收到队列消息: payload=3
+2025-12-26T09:33:27.321+08:00 ERROR 96146 --- [booklore-api] [ntContainer#1-1] c.p.l.s.s.NoteModerationConsumer         : 【敏感词审查】处理异常: payload=3
+
+java.lang.RuntimeException: 笔记不存在
+	at com.project.login.service.sensitive.SensitiveWordServiceImpl.checkNote(SensitiveWordServiceImpl.java:61) ~[main/:na]
+	at com.project.login.service.sensitive.NoteModerationConsumer.onMessage(NoteModerationConsumer.java:29) ~[main/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[na:na]
+	at org.springframework.messaging.handler.invocation.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:169) ~[spring-messaging-6.2.8.jar:6.2.8]
+	at org.springframework.amqp.rabbit.listener.adapter.KotlinAwareInvocableHandlerMethod.doInvoke(KotlinAwareInvocableHandlerMethod.java:45) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.messaging.handler.invocation.InvocableHandlerMethod.invoke(InvocableHandlerMethod.java:119) ~[spring-messaging-6.2.8.jar:6.2.8]
+	at org.springframework.amqp.rabbit.listener.adapter.HandlerAdapter.invoke(HandlerAdapter.java:75) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.invokeHandler(MessagingMessageListenerAdapter.java:270) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.invokeHandlerAndProcessResult(MessagingMessageListenerAdapter.java:217) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.onMessage(MessagingMessageListenerAdapter.java:148) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.doInvokeListener(AbstractMessageListenerContainer.java:1694) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.actualInvokeListener(AbstractMessageListenerContainer.java:1616) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.invokeListener(AbstractMessageListenerContainer.java:1604) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.doExecuteListener(AbstractMessageListenerContainer.java:1595) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.executeListenerAndHandleException(AbstractMessageListenerContainer.java:1540) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.lambda$executeListener$8(AbstractMessageListenerContainer.java:1518) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at io.micrometer.observation.Observation.observe(Observation.java:498) ~[micrometer-observation-1.15.1.jar:1.15.1]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.executeListener(AbstractMessageListenerContainer.java:1518) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer.doReceiveAndExecute(SimpleMessageListenerContainer.java:1085) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer.receiveAndExecute(SimpleMessageListenerContainer.java:1021) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.mainLoop(SimpleMessageListenerContainer.java:1423) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.run(SimpleMessageListenerContainer.java:1324) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2025-12-26T09:33:50.959+08:00  INFO 96146 --- [booklore-api] [ool-19-thread-1] c.p.l.s.s.SensitiveWordServiceImpl       : 【LLM审查】开始调用，文本长度: 2618
+2025-12-26T09:33:50.968+08:00  INFO 96146 --- [booklore-api] [ool-19-thread-1] c.p.l.s.s.SensitiveWordServiceImpl       : 【LLM审查】发起请求，尝试次数: 1/3
+2025-12-26T09:33:52.194+08:00  INFO 96146 --- [booklore-api] [ool-19-thread-1] c.p.l.s.s.SensitiveWordServiceImpl       : 【LLM审查】请求成功，耗时: 1235ms
+2025-12-26T09:33:57.590+08:00  INFO 96146 --- [booklore-api] [ool-21-thread-1] c.p.l.s.s.SensitiveWordServiceImpl       : 【LLM审查】开始调用，文本长度: 2618
+2025-12-26T09:33:57.590+08:00  INFO 96146 --- [booklore-api] [ool-22-thread-1] c.p.l.s.s.SensitiveWordServiceImpl       : 【LLM审查】开始调用，文本长度: 2111
+2025-12-26T09:33:57.591+08:00  INFO 96146 --- [booklore-api] [ool-21-thread-1] c.p.l.s.s.SensitiveWordServiceImpl       : 【LLM审查】发起请求，尝试次数: 1/3
+2025-12-26T09:33:57.591+08:00  INFO 96146 --- [booklore-api] [ool-22-thread-1] c.p.l.s.s.SensitiveWordServiceImpl       : 【LLM审查】发起请求，尝试次数: 1/3
+2025-12-26T09:33:58.610+08:00  INFO 96146 --- [booklore-api] [ool-22-thread-1] c.p.l.s.s.SensitiveWordServiceImpl       : 【LLM审查】请求成功，耗时: 1020ms
+2025-12-26T09:33:58.650+08:00  INFO 96146 --- [booklore-api] [ool-21-thread-1] c.p.l.s.s.SensitiveWordServiceImpl       : 【LLM审查】请求成功，耗时: 1060ms
+2025-12-26T09:45:53.206+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m9s342ms).
+2025-12-26T09:47:05.238+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m12s33ms).
+2025-12-26T09:49:50.496+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m45s258ms).
+2025-12-26T09:50:36.660+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=46s165ms).
+2025-12-26T09:55:58.056+08:00 ERROR 96146 --- [booklore-api] [ 127.0.0.1:5672] o.s.a.r.c.CachingConnectionFactory       : Shutdown Signal: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 1 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+2025-12-26T09:55:58.275+08:00  WARN 96146 --- [booklore-api] [ntContainer#0-1] o.s.a.r.l.SimpleMessageListenerContainer : Consumer raised exception, processing can restart if the connection factory supports it
+
+com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 1 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:528) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:349) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:193) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:125) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:761) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.access$400(AMQConnection.java:48) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:688) ~[amqp-client-5.25.0.jar:5.25.0]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2025-12-26T09:55:58.297+08:00  INFO 96146 --- [booklore-api] [ntContainer#0-1] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@76d04a25: tags=[[amq.ctag-id2PT-vEEoa80YX8GJO8_w]], channel=Cached Rabbit Channel: AMQChannel(amqp://admin@127.0.0.1:5672/,1), conn: Proxy@782d675e Shared Rabbit Connection: SimpleConnection@18d9ba1 [delegate=amqp://admin@127.0.0.1:5672/, localPort=51918], acknowledgeMode=MANUAL local queue size=0
+2025-12-26T10:10:21.186+08:00  INFO 96146 --- [booklore-api] [nio-8080-exec-8] c.p.login.service.minio.MinioService     : File deleted from MinIO: 1fbf8152-0325-4a4f-a7ad-9f9f9a0024fa_element-plus-tips.md
+2025-12-26T10:10:21.221+08:00  INFO 96146 --- [booklore-api] [ntContainer#1-1] c.p.l.s.s.NoteModerationConsumer         : 【敏感词审查】收到队列消息: payload=6
+2025-12-26T10:10:21.223+08:00 ERROR 96146 --- [booklore-api] [ntContainer#1-1] c.p.l.s.s.NoteModerationConsumer         : 【敏感词审查】处理异常: payload=6
+
+java.lang.RuntimeException: 笔记不存在
+	at com.project.login.service.sensitive.SensitiveWordServiceImpl.checkNote(SensitiveWordServiceImpl.java:61) ~[main/:na]
+	at com.project.login.service.sensitive.NoteModerationConsumer.onMessage(NoteModerationConsumer.java:29) ~[main/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[na:na]
+	at org.springframework.messaging.handler.invocation.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:169) ~[spring-messaging-6.2.8.jar:6.2.8]
+	at org.springframework.amqp.rabbit.listener.adapter.KotlinAwareInvocableHandlerMethod.doInvoke(KotlinAwareInvocableHandlerMethod.java:45) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.messaging.handler.invocation.InvocableHandlerMethod.invoke(InvocableHandlerMethod.java:119) ~[spring-messaging-6.2.8.jar:6.2.8]
+	at org.springframework.amqp.rabbit.listener.adapter.HandlerAdapter.invoke(HandlerAdapter.java:75) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.invokeHandler(MessagingMessageListenerAdapter.java:270) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.invokeHandlerAndProcessResult(MessagingMessageListenerAdapter.java:217) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.onMessage(MessagingMessageListenerAdapter.java:148) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.doInvokeListener(AbstractMessageListenerContainer.java:1694) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.actualInvokeListener(AbstractMessageListenerContainer.java:1616) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.invokeListener(AbstractMessageListenerContainer.java:1604) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.doExecuteListener(AbstractMessageListenerContainer.java:1595) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.executeListenerAndHandleException(AbstractMessageListenerContainer.java:1540) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.lambda$executeListener$8(AbstractMessageListenerContainer.java:1518) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at io.micrometer.observation.Observation.observe(Observation.java:498) ~[micrometer-observation-1.15.1.jar:1.15.1]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.executeListener(AbstractMessageListenerContainer.java:1518) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer.doReceiveAndExecute(SimpleMessageListenerContainer.java:1085) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer.receiveAndExecute(SimpleMessageListenerContainer.java:1021) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.mainLoop(SimpleMessageListenerContainer.java:1423) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.run(SimpleMessageListenerContainer.java:1324) ~[spring-rabbit-3.2.5.jar:3.2.5]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2025-12-26T10:10:53.396+08:00  INFO 96146 --- [booklore-api] [ool-71-thread-1] c.p.l.s.s.SensitiveWordServiceImpl       : 【LLM审查】开始调用，文本长度: 2618
+2025-12-26T10:10:53.398+08:00  INFO 96146 --- [booklore-api] [ool-71-thread-1] c.p.l.s.s.SensitiveWordServiceImpl       : 【LLM审查】发起请求，尝试次数: 1/3
+2025-12-26T10:10:54.545+08:00  INFO 96146 --- [booklore-api] [ool-71-thread-1] c.p.l.s.s.SensitiveWordServiceImpl       : 【LLM审查】请求成功，耗时: 1149ms
+2025-12-26T10:11:17.670+08:00  INFO 96146 --- [booklore-api] [ool-75-thread-1] c.p.l.s.s.SensitiveWordServiceImpl       : 【LLM审查】开始调用，文本长度: 2618
+2025-12-26T10:11:17.673+08:00  INFO 96146 --- [booklore-api] [ool-75-thread-1] c.p.l.s.s.SensitiveWordServiceImpl       : 【LLM审查】发起请求，尝试次数: 1/3
+2025-12-26T10:11:18.626+08:00  INFO 96146 --- [booklore-api] [ool-75-thread-1] c.p.l.s.s.SensitiveWordServiceImpl       : 【LLM审查】请求成功，耗时: 956ms
+2025-12-26T10:11:23.911+08:00  INFO 96146 --- [booklore-api] [ool-78-thread-1] c.p.l.s.s.SensitiveWordServiceImpl       : 【LLM审查】开始调用，文本长度: 2111
+2025-12-26T10:11:23.911+08:00  INFO 96146 --- [booklore-api] [ool-77-thread-1] c.p.l.s.s.SensitiveWordServiceImpl       : 【LLM审查】开始调用，文本长度: 2618
+2025-12-26T10:11:23.917+08:00  INFO 96146 --- [booklore-api] [ool-77-thread-1] c.p.l.s.s.SensitiveWordServiceImpl       : 【LLM审查】发起请求，尝试次数: 1/3
+2025-12-26T10:11:23.917+08:00  INFO 96146 --- [booklore-api] [ool-78-thread-1] c.p.l.s.s.SensitiveWordServiceImpl       : 【LLM审查】发起请求，尝试次数: 1/3
+2025-12-26T10:11:24.938+08:00  INFO 96146 --- [booklore-api] [ool-77-thread-1] c.p.l.s.s.SensitiveWordServiceImpl       : 【LLM审查】请求成功，耗时: 1027ms
+2025-12-26T10:11:25.064+08:00  INFO 96146 --- [booklore-api] [ool-78-thread-1] c.p.l.s.s.SensitiveWordServiceImpl       : 【LLM审查】请求成功，耗时: 1153ms
+2025-12-26T10:25:49.938+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=10m13s65ms).
+2025-12-26T10:27:22.273+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m32s339ms).
+2025-12-26T10:36:43.884+08:00 ERROR 96146 --- [booklore-api] [ 127.0.0.1:5672] o.s.a.r.c.CachingConnectionFactory       : Shutdown Signal: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 3 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+2025-12-26T10:36:44.420+08:00  WARN 96146 --- [booklore-api] [ntContainer#0-2] o.s.a.r.l.SimpleMessageListenerContainer : Consumer raised exception, processing can restart if the connection factory supports it
+
+com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 3 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:528) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:349) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:193) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:125) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:761) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.access$400(AMQConnection.java:48) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:688) ~[amqp-client-5.25.0.jar:5.25.0]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2025-12-26T10:36:44.424+08:00  INFO 96146 --- [booklore-api] [ntContainer#0-2] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@9c163a2: tags=[[amq.ctag-cHzSXANz1g_-dQI0_LPM-w]], channel=Cached Rabbit Channel: AMQChannel(amqp://admin@127.0.0.1:5672/,3), conn: Proxy@782d675e Shared Rabbit Connection: SimpleConnection@18d9ba1 [delegate=amqp://admin@127.0.0.1:5672/, localPort=51918], acknowledgeMode=MANUAL local queue size=0
+2025-12-26T10:45:51.700+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m25s872ms).
+2025-12-26T11:03:21.367+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=17m29s666ms).
+2025-12-26T12:11:58.265+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h8m5s248ms).
+2025-12-26T13:01:57.255+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=49m58s990ms).
+2025-12-26T14:00:36.543+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=58m39s289ms).
+2025-12-26T14:33:33.475+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=32m56s932ms).
+2025-12-26T15:04:38.418+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=31m4s943ms).
+2025-12-26T15:53:02.833+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=48m24s415ms).
+2025-12-26T16:11:18.903+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=18m16s69ms).
+2025-12-26T17:12:57.903+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h1m39s).
+2025-12-26T17:31:17.864+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m49s934ms).
+2025-12-26T18:26:42.418+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=55m24s553ms).
+2025-12-26T18:55:35.412+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=28m52s995ms).
+2025-12-26T19:56:33.056+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h57s644ms).
+2025-12-26T20:28:30.841+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=31m57s784ms).
+2025-12-26T20:34:58.779+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=4m57s916ms).
+2025-12-26T20:54:48.632+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=18m19s831ms).
+2025-12-26T21:44:52.028+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=50m3s395ms).
+2025-12-26T22:49:21.379+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h4m29s352ms).
+2025-12-27T00:00:27.251+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h11m5s872ms).
+2025-12-27T00:49:42.662+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=49m15s410ms).
+2025-12-27T01:54:47.701+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h5m5s40ms).
+2025-12-27T03:03:33.874+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h8m46s173ms).
+2025-12-27T04:04:40.546+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h1m6s672ms).
+2025-12-27T05:10:41.467+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h6m921ms).
+2025-12-27T06:23:28.859+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h12m47s391ms).
+2025-12-27T07:55:36.864+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h32m8s6ms).
+2025-12-27T08:13:24.734+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=17m47s870ms).
+2025-12-27T09:04:01.306+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=49m6s548ms).
+2025-12-27T09:49:18.505+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=45m17s200ms).
+2025-12-27T10:07:48.193+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=18m29s688ms).
+2025-12-27T10:10:34.970+08:00 ERROR 96146 --- [booklore-api] [ 127.0.0.1:5672] o.s.a.r.c.CachingConnectionFactory       : Shutdown Signal: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+2025-12-27T10:10:35.850+08:00  WARN 96146 --- [booklore-api] [ntContainer#0-3] o.s.a.r.l.SimpleMessageListenerContainer : Consumer raised exception, processing can restart if the connection factory supports it
+
+com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:528) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:349) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:193) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:125) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:761) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.access$400(AMQConnection.java:48) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:688) ~[amqp-client-5.25.0.jar:5.25.0]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2025-12-27T10:10:35.853+08:00  INFO 96146 --- [booklore-api] [ntContainer#0-3] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@60772b46: tags=[[amq.ctag-JBo4QNGS0sayMpULssamSA]], channel=Cached Rabbit Channel: AMQChannel(amqp://admin@127.0.0.1:5672/,4), conn: Proxy@782d675e Shared Rabbit Connection: SimpleConnection@18d9ba1 [delegate=amqp://admin@127.0.0.1:5672/, localPort=51918], acknowledgeMode=MANUAL local queue size=0
+2025-12-27T10:45:00.216+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=37m12s23ms).
+2025-12-27T11:11:58.357+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=26m58s140ms).
+2025-12-27T12:02:57.422+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=50m59s66ms).
+2025-12-27T12:13:27.180+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=10m29s757ms).
+2025-12-27T12:49:20.479+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=34m23s273ms).
+2025-12-27T13:30:21.747+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=41m1s269ms).
+2025-12-27T14:14:12.972+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=43m51s225ms).
+2025-12-27T15:31:06.016+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h16m53s43ms).
+2025-12-27T16:16:12.612+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=45m6s597ms).
+2025-12-27T17:34:26.642+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h18m14s30ms).
+2025-12-27T18:36:18.754+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h1m52s112ms).
+2025-12-27T19:52:48.929+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h14m30s135ms).
+2025-12-27T21:21:08.716+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h28m19s788ms).
+2025-12-27T22:15:02.219+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=53m53s503ms).
+2025-12-27T23:10:28.191+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=55m25s972ms).
+2025-12-28T00:20:34.419+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h10m6s228ms).
+2025-12-28T01:25:14.516+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h4m40s97ms).
+2025-12-28T01:58:44.422+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=33m29s906ms).
+2025-12-28T02:51:19.257+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=52m34s834ms).
+2025-12-28T03:43:20.270+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=52m1s14ms).
+2025-12-28T05:00:59.504+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h17m39s234ms).
+2025-12-28T06:19:11.960+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h18m12s456ms).
+2025-12-28T07:14:45.010+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=55m33s50ms).
+2025-12-28T08:04:10.646+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=49m25s635ms).
+2025-12-28T08:05:32.910+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m22s264ms).
+2025-12-28T08:07:39.936+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m7s26ms).
+2025-12-28T08:32:11.531+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=24m31s596ms).
+2025-12-28T09:49:14.800+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h17m3s269ms).
+2025-12-28T10:02:21.200+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=13m6s400ms).
+2025-12-28T10:03:26.620+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m5s420ms).
+2025-12-28T10:20:34.353+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=17m7s732ms).
+2025-12-28T10:22:57.819+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m23s467ms).
+2025-12-28T10:34:33.450+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=11m35s631ms).
+2025-12-28T10:36:36.732+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m3s281ms).
+2025-12-28T10:37:24.804+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=48s73ms).
+2025-12-28T10:48:52.306+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=11m27s500ms).
+2025-12-28T11:21:07.084+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=32m14s780ms).
+2025-12-28T11:29:38.155+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=8m31s70ms).
+2025-12-28T11:33:43.916+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=4m5s762ms).
+2025-12-28T11:35:07.823+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m23s906ms).
+2025-12-28T11:39:43.385+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=4m35s563ms).
+2025-12-28T11:43:04.392+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3m21s7ms).
+2025-12-28T11:46:19.565+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3m15s173ms).
+2025-12-28T11:55:38.665+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m19s100ms).
+2025-12-28T12:01:50.597+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=6m11s932ms).
+2025-12-28T12:05:10.374+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3m19s777ms).
+2025-12-28T12:09:00.377+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3m50s3ms).
+2025-12-28T12:51:59.157+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=42m58s779ms).
+2025-12-28T14:07:40.246+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h15m41s90ms).
+2025-12-28T15:24:55.516+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h17m15s269ms).
+2025-12-28T16:39:57.499+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h15m1s984ms).
+2025-12-28T17:57:50.494+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h17m52s994ms).
+2025-12-28T19:16:33.026+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h18m42s532ms).
+2025-12-28T19:34:32.973+08:00 ERROR 96146 --- [booklore-api] [ 127.0.0.1:5672] o.s.a.r.c.CachingConnectionFactory       : Shutdown Signal: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+2025-12-28T19:34:33.931+08:00  WARN 96146 --- [booklore-api] [ntContainer#0-4] o.s.a.r.l.SimpleMessageListenerContainer : Consumer raised exception, processing can restart if the connection factory supports it
+
+com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:528) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:349) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:193) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:125) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:761) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.access$400(AMQConnection.java:48) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:688) ~[amqp-client-5.25.0.jar:5.25.0]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2025-12-28T19:34:33.934+08:00  INFO 96146 --- [booklore-api] [ntContainer#0-4] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@433f5faf: tags=[[amq.ctag--VudoVUBWqlG57k82rvwbg]], channel=Cached Rabbit Channel: AMQChannel(amqp://admin@127.0.0.1:5672/,4), conn: Proxy@782d675e Shared Rabbit Connection: SimpleConnection@18d9ba1 [delegate=amqp://admin@127.0.0.1:5672/, localPort=51918], acknowledgeMode=MANUAL local queue size=0
+2025-12-28T19:34:40.167+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=18m7s141ms).
+2025-12-28T19:37:33.665+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m53s499ms).
+2025-12-28T19:42:57.765+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5m24s100ms).
+2025-12-28T19:46:55.850+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3m58s84ms).
+2025-12-28T20:22:18.095+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=35m22s246ms).
+2025-12-28T21:22:26.247+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h8s152ms).
+2025-12-28T21:39:42.247+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=17m16s).
+2025-12-28T22:20:37.216+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=40m54s969ms).
+2025-12-28T22:36:03.334+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m26s118ms).
+2025-12-28T23:01:39.882+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=24m6s529ms).
+2025-12-28T23:28:29.825+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=26m49s943ms).
+2025-12-29T00:02:58.894+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=32m59s45ms).
+2025-12-29T01:21:57.476+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h18m58s583ms).
+2025-12-29T02:39:03.232+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h17m5s756ms).
+2025-12-29T03:45:20.787+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h6m17s554ms).
+2025-12-29T04:51:56.022+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h6m35s236ms).
+2025-12-29T06:09:39.421+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h17m43s398ms).
+2025-12-29T06:54:18.471+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=44m39s51ms).
+2025-12-29T07:52:10.499+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=57m52s28ms).
+2025-12-29T08:30:26.690+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=38m16s190ms).
+2025-12-29T09:11:35.938+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=41m9s247ms).
+2025-12-29T09:56:58.276+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=45m22s340ms).
+2025-12-29T10:57:58.337+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h1m60ms).
+2025-12-29T12:15:17.562+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h17m19s226ms).
+2025-12-29T12:41:11.360+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=25m53s797ms).
+2025-12-29T12:54:52.056+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5m10s612ms).
+2025-12-29T13:02:09.709+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=6m47s645ms).
+2025-12-29T13:40:23.190+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=38m13s483ms).
+2025-12-29T13:59:34.467+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=17m41s271ms).
+2025-12-29T14:01:19.907+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m45s439ms).
+2025-12-29T14:03:13.869+08:00 ERROR 96146 --- [booklore-api] [ 127.0.0.1:5672] o.s.a.r.c.CachingConnectionFactory       : Shutdown Signal: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+2025-12-29T14:03:13.956+08:00  WARN 96146 --- [booklore-api] [ntContainer#0-5] o.s.a.r.l.SimpleMessageListenerContainer : Consumer raised exception, processing can restart if the connection factory supports it
+
+com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:528) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:349) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:193) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:125) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:761) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.access$400(AMQConnection.java:48) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:688) ~[amqp-client-5.25.0.jar:5.25.0]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2025-12-29T14:03:13.968+08:00  INFO 96146 --- [booklore-api] [ntContainer#0-5] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@7e967234: tags=[[amq.ctag-XuUbzT3jTU00OuCRWO61ng]], channel=Cached Rabbit Channel: AMQChannel(amqp://admin@127.0.0.1:5672/,4), conn: Proxy@782d675e Shared Rabbit Connection: SimpleConnection@18d9ba1 [delegate=amqp://admin@127.0.0.1:5672/, localPort=51918], acknowledgeMode=MANUAL local queue size=0
+2025-12-29T15:00:21.843+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=56m31s914ms).
+2025-12-29T16:10:05.255+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h9m43s413ms).
+2025-12-29T16:27:21.938+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=17m16s682ms).
+2025-12-29T16:47:42.451+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m50s458ms).
+2025-12-29T17:06:09.859+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m57s390ms).
+2025-12-29T17:28:04.624+08:00 ERROR 96146 --- [booklore-api] [ 127.0.0.1:5672] o.s.a.r.c.CachingConnectionFactory       : Shutdown Signal: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+2025-12-29T17:28:04.706+08:00  WARN 96146 --- [booklore-api] [ntContainer#0-6] o.s.a.r.l.SimpleMessageListenerContainer : Consumer raised exception, processing can restart if the connection factory supports it
+
+com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:528) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:349) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:193) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:125) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:761) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.access$400(AMQConnection.java:48) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:688) ~[amqp-client-5.25.0.jar:5.25.0]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2025-12-29T17:28:04.708+08:00  INFO 96146 --- [booklore-api] [ntContainer#0-6] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@1a2bdfa6: tags=[[amq.ctag-cCzAXghBDkqbngy1MTxaLA]], channel=Cached Rabbit Channel: AMQChannel(amqp://admin@127.0.0.1:5672/,4), conn: Proxy@782d675e Shared Rabbit Connection: SimpleConnection@18d9ba1 [delegate=amqp://admin@127.0.0.1:5672/, localPort=51918], acknowledgeMode=MANUAL local queue size=0
+2025-12-29T17:58:05.815+08:00 ERROR 96146 --- [booklore-api] [ 127.0.0.1:5672] o.s.a.r.c.CachingConnectionFactory       : Shutdown Signal: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+2025-12-29T17:58:06.737+08:00  WARN 96146 --- [booklore-api] [ntContainer#0-7] o.s.a.r.l.SimpleMessageListenerContainer : Consumer raised exception, processing can restart if the connection factory supports it
+
+com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:528) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:349) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:193) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:125) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:761) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.access$400(AMQConnection.java:48) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:688) ~[amqp-client-5.25.0.jar:5.25.0]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2025-12-29T17:58:06.739+08:00  INFO 96146 --- [booklore-api] [ntContainer#0-7] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@48f3c2de: tags=[[amq.ctag-whrfUTO0H0hbO5UZfN97sg]], channel=Cached Rabbit Channel: AMQChannel(amqp://admin@127.0.0.1:5672/,4), conn: Proxy@782d675e Shared Rabbit Connection: SimpleConnection@18d9ba1 [delegate=amqp://admin@127.0.0.1:5672/, localPort=51918], acknowledgeMode=MANUAL local queue size=0
+2025-12-29T18:25:09.439+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m56s815ms).
+2025-12-29T18:38:25.055+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=11m45s585ms).
+2025-12-29T18:54:59.392+08:00 ERROR 96146 --- [booklore-api] [ 127.0.0.1:5672] o.s.a.r.c.CachingConnectionFactory       : Shutdown Signal: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+2025-12-29T18:55:00.356+08:00  WARN 96146 --- [booklore-api] [ntContainer#0-8] o.s.a.r.l.SimpleMessageListenerContainer : Consumer raised exception, processing can restart if the connection factory supports it
+
+com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:528) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:349) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:193) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:125) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:761) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.access$400(AMQConnection.java:48) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:688) ~[amqp-client-5.25.0.jar:5.25.0]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2025-12-29T18:55:00.358+08:00  INFO 96146 --- [booklore-api] [ntContainer#0-8] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@44d48bd4: tags=[[amq.ctag-wYK8ADTuc24m7hgfTxtdFA]], channel=Cached Rabbit Channel: AMQChannel(amqp://admin@127.0.0.1:5672/,4), conn: Proxy@782d675e Shared Rabbit Connection: SimpleConnection@18d9ba1 [delegate=amqp://admin@127.0.0.1:5672/, localPort=51918], acknowledgeMode=MANUAL local queue size=0
+2025-12-29T19:38:06.909+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=17m27s866ms).
+2025-12-29T19:42:04.192+08:00 ERROR 96146 --- [booklore-api] [ 127.0.0.1:5672] o.s.a.r.c.CachingConnectionFactory       : Shutdown Signal: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+2025-12-29T19:42:04.764+08:00  WARN 96146 --- [booklore-api] [ntContainer#0-9] o.s.a.r.l.SimpleMessageListenerContainer : Consumer raised exception, processing can restart if the connection factory supports it
+
+com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:528) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:349) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:193) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:125) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:761) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.access$400(AMQConnection.java:48) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:688) ~[amqp-client-5.25.0.jar:5.25.0]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2025-12-29T19:42:04.765+08:00  INFO 96146 --- [booklore-api] [ntContainer#0-9] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@31d826b8: tags=[[amq.ctag-F0aNahrY8AN4ARRUCw94mQ]], channel=Cached Rabbit Channel: AMQChannel(amqp://admin@127.0.0.1:5672/,4), conn: Proxy@782d675e Shared Rabbit Connection: SimpleConnection@18d9ba1 [delegate=amqp://admin@127.0.0.1:5672/, localPort=51918], acknowledgeMode=MANUAL local queue size=0
+2025-12-29T20:12:05.455+08:00 ERROR 96146 --- [booklore-api] [ 127.0.0.1:5672] o.s.a.r.c.CachingConnectionFactory       : Shutdown Signal: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+2025-12-29T20:12:05.475+08:00  WARN 96146 --- [booklore-api] [tContainer#0-10] o.s.a.r.l.SimpleMessageListenerContainer : Consumer raised exception, processing can restart if the connection factory supports it
+
+com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:528) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:349) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:193) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:125) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:761) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.access$400(AMQConnection.java:48) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:688) ~[amqp-client-5.25.0.jar:5.25.0]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2025-12-29T20:12:05.476+08:00  INFO 96146 --- [booklore-api] [tContainer#0-10] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@2f81e2b8: tags=[[amq.ctag-7kjM5G6Ba8qZMtbnnkRLag]], channel=Cached Rabbit Channel: AMQChannel(amqp://admin@127.0.0.1:5672/,4), conn: Proxy@782d675e Shared Rabbit Connection: SimpleConnection@18d9ba1 [delegate=amqp://admin@127.0.0.1:5672/, localPort=51918], acknowledgeMode=MANUAL local queue size=0
+2025-12-29T20:54:55.157+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m47s452ms).
+2025-12-29T20:58:23.655+08:00 ERROR 96146 --- [booklore-api] [ 127.0.0.1:5672] o.s.a.r.c.CachingConnectionFactory       : Shutdown Signal: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+2025-12-29T20:58:24.626+08:00  WARN 96146 --- [booklore-api] [tContainer#0-11] o.s.a.r.l.SimpleMessageListenerContainer : Consumer raised exception, processing can restart if the connection factory supports it
+
+com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:528) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:349) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:193) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:125) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:761) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.access$400(AMQConnection.java:48) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:688) ~[amqp-client-5.25.0.jar:5.25.0]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2025-12-29T20:58:24.629+08:00  INFO 96146 --- [booklore-api] [tContainer#0-11] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@5088d61d: tags=[[amq.ctag-PAuYelstmcec0bG5jGkLOg]], channel=Cached Rabbit Channel: AMQChannel(amqp://admin@127.0.0.1:5672/,4), conn: Proxy@782d675e Shared Rabbit Connection: SimpleConnection@18d9ba1 [delegate=amqp://admin@127.0.0.1:5672/, localPort=51918], acknowledgeMode=MANUAL local queue size=0
+2025-12-29T21:25:21.200+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Retrograde clock change detected (housekeeper delta=25s681ms), soft-evicting connections from pool.
+2025-12-29T21:28:20.999+08:00 ERROR 96146 --- [booklore-api] [ 127.0.0.1:5672] o.s.a.r.c.CachingConnectionFactory       : Shutdown Signal: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+2025-12-29T21:28:21.776+08:00  WARN 96146 --- [booklore-api] [tContainer#0-12] o.s.a.r.l.SimpleMessageListenerContainer : Consumer raised exception, processing can restart if the connection factory supports it
+
+com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:528) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:349) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:193) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:125) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:761) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.access$400(AMQConnection.java:48) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:688) ~[amqp-client-5.25.0.jar:5.25.0]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2025-12-29T21:28:21.778+08:00  INFO 96146 --- [booklore-api] [tContainer#0-12] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@778f2c63: tags=[[amq.ctag-CqvoEdFslGKdT6vVDqvAtw]], channel=Cached Rabbit Channel: AMQChannel(amqp://admin@127.0.0.1:5672/,4), conn: Proxy@782d675e Shared Rabbit Connection: SimpleConnection@18d9ba1 [delegate=amqp://admin@127.0.0.1:5672/, localPort=51918], acknowledgeMode=MANUAL local queue size=0
+2025-12-29T22:07:15.177+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=12m23s559ms).
+2025-12-29T22:10:16.095+08:00 ERROR 96146 --- [booklore-api] [ 127.0.0.1:5672] o.s.a.r.c.CachingConnectionFactory       : Shutdown Signal: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+2025-12-29T22:10:16.762+08:00  WARN 96146 --- [booklore-api] [tContainer#0-13] o.s.a.r.l.SimpleMessageListenerContainer : Consumer raised exception, processing can restart if the connection factory supports it
+
+com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:528) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:349) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:193) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:125) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:761) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.access$400(AMQConnection.java:48) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:688) ~[amqp-client-5.25.0.jar:5.25.0]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2025-12-29T22:10:16.766+08:00  INFO 96146 --- [booklore-api] [tContainer#0-13] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@1b76599d: tags=[[amq.ctag-X1B_Eo4A8Y5lEnJUFxYHZQ]], channel=Cached Rabbit Channel: AMQChannel(amqp://admin@127.0.0.1:5672/,4), conn: Proxy@782d675e Shared Rabbit Connection: SimpleConnection@18d9ba1 [delegate=amqp://admin@127.0.0.1:5672/, localPort=51918], acknowledgeMode=MANUAL local queue size=0
+2025-12-29T22:40:17.522+08:00 ERROR 96146 --- [booklore-api] [ 127.0.0.1:5672] o.s.a.r.c.CachingConnectionFactory       : Shutdown Signal: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+2025-12-29T22:40:18.514+08:00  WARN 96146 --- [booklore-api] [tContainer#0-14] o.s.a.r.l.SimpleMessageListenerContainer : Consumer raised exception, processing can restart if the connection factory supports it
+
+com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:528) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:349) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:193) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:125) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:761) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.access$400(AMQConnection.java:48) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:688) ~[amqp-client-5.25.0.jar:5.25.0]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2025-12-29T22:40:18.518+08:00  INFO 96146 --- [booklore-api] [tContainer#0-14] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@35d10e30: tags=[[amq.ctag-amIhrP7d2rlgUPzJ5PpaiA]], channel=Cached Rabbit Channel: AMQChannel(amqp://admin@127.0.0.1:5672/,4), conn: Proxy@782d675e Shared Rabbit Connection: SimpleConnection@18d9ba1 [delegate=amqp://admin@127.0.0.1:5672/, localPort=51918], acknowledgeMode=MANUAL local queue size=0
+2025-12-29T23:10:19.110+08:00 ERROR 96146 --- [booklore-api] [ 127.0.0.1:5672] o.s.a.r.c.CachingConnectionFactory       : Shutdown Signal: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+2025-12-29T23:10:20.085+08:00  WARN 96146 --- [booklore-api] [tContainer#0-15] o.s.a.r.l.SimpleMessageListenerContainer : Consumer raised exception, processing can restart if the connection factory supports it
+
+com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:528) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:349) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:193) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:125) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:761) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.access$400(AMQConnection.java:48) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:688) ~[amqp-client-5.25.0.jar:5.25.0]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2025-12-29T23:10:20.089+08:00  INFO 96146 --- [booklore-api] [tContainer#0-15] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@6f3be387: tags=[[amq.ctag--eStdFF-NzoUX-tVRYibew]], channel=Cached Rabbit Channel: AMQChannel(amqp://admin@127.0.0.1:5672/,4), conn: Proxy@782d675e Shared Rabbit Connection: SimpleConnection@18d9ba1 [delegate=amqp://admin@127.0.0.1:5672/, localPort=51918], acknowledgeMode=MANUAL local queue size=0
+2025-12-29T23:40:20.911+08:00 ERROR 96146 --- [booklore-api] [ 127.0.0.1:5672] o.s.a.r.c.CachingConnectionFactory       : Shutdown Signal: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+2025-12-29T23:40:21.575+08:00  WARN 96146 --- [booklore-api] [tContainer#0-16] o.s.a.r.l.SimpleMessageListenerContainer : Consumer raised exception, processing can restart if the connection factory supports it
+
+com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:528) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:349) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:193) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:125) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:761) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.access$400(AMQConnection.java:48) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:688) ~[amqp-client-5.25.0.jar:5.25.0]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2025-12-29T23:40:21.578+08:00  INFO 96146 --- [booklore-api] [tContainer#0-16] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@2c13c069: tags=[[amq.ctag-iBGdKEzIEp7F7aEYUzUOtg]], channel=Cached Rabbit Channel: AMQChannel(amqp://admin@127.0.0.1:5672/,4), conn: Proxy@782d675e Shared Rabbit Connection: SimpleConnection@18d9ba1 [delegate=amqp://admin@127.0.0.1:5672/, localPort=51918], acknowledgeMode=MANUAL local queue size=0
+2025-12-30T00:23:59.520+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m12s755ms).
+2025-12-30T00:26:04.868+08:00 ERROR 96146 --- [booklore-api] [ 127.0.0.1:5672] o.s.a.r.c.CachingConnectionFactory       : Shutdown Signal: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+2025-12-30T00:26:04.873+08:00  WARN 96146 --- [booklore-api] [tContainer#0-17] o.s.a.r.l.SimpleMessageListenerContainer : Consumer raised exception, processing can restart if the connection factory supports it
+
+com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:528) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:349) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:193) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:125) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:761) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.access$400(AMQConnection.java:48) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:688) ~[amqp-client-5.25.0.jar:5.25.0]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2025-12-30T00:26:04.881+08:00  INFO 96146 --- [booklore-api] [tContainer#0-17] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@34f36cfb: tags=[[amq.ctag-Q9H8pqEFA5GNJZEUwRXZOQ]], channel=Cached Rabbit Channel: AMQChannel(amqp://admin@127.0.0.1:5672/,4), conn: Proxy@782d675e Shared Rabbit Connection: SimpleConnection@18d9ba1 [delegate=amqp://admin@127.0.0.1:5672/, localPort=51918], acknowledgeMode=MANUAL local queue size=0
+2025-12-30T00:56:05.340+08:00 ERROR 96146 --- [booklore-api] [ 127.0.0.1:5672] o.s.a.r.c.CachingConnectionFactory       : Shutdown Signal: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+2025-12-30T00:56:05.505+08:00  WARN 96146 --- [booklore-api] [tContainer#0-18] o.s.a.r.l.SimpleMessageListenerContainer : Consumer raised exception, processing can restart if the connection factory supports it
+
+com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:528) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:349) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:193) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:125) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:761) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.access$400(AMQConnection.java:48) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:688) ~[amqp-client-5.25.0.jar:5.25.0]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2025-12-30T00:56:05.509+08:00  INFO 96146 --- [booklore-api] [tContainer#0-18] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@6b40270: tags=[[amq.ctag-m39dH7x9lUfW_Khjpp2elw]], channel=Cached Rabbit Channel: AMQChannel(amqp://admin@127.0.0.1:5672/,4), conn: Proxy@782d675e Shared Rabbit Connection: SimpleConnection@18d9ba1 [delegate=amqp://admin@127.0.0.1:5672/, localPort=51918], acknowledgeMode=MANUAL local queue size=0
+2025-12-30T01:40:01.663+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m29s155ms).
+2025-12-30T01:42:07.415+08:00 ERROR 96146 --- [booklore-api] [ 127.0.0.1:5672] o.s.a.r.c.CachingConnectionFactory       : Shutdown Signal: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+2025-12-30T01:42:08.310+08:00  WARN 96146 --- [booklore-api] [tContainer#0-19] o.s.a.r.l.SimpleMessageListenerContainer : Consumer raised exception, processing can restart if the connection factory supports it
+
+com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:528) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:349) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:193) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:125) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:761) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.access$400(AMQConnection.java:48) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:688) ~[amqp-client-5.25.0.jar:5.25.0]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2025-12-30T01:42:08.312+08:00  INFO 96146 --- [booklore-api] [tContainer#0-19] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@77a6fe89: tags=[[amq.ctag-wsdml4sJJ5uPs6anbLzHoA]], channel=Cached Rabbit Channel: AMQChannel(amqp://admin@127.0.0.1:5672/,4), conn: Proxy@782d675e Shared Rabbit Connection: SimpleConnection@18d9ba1 [delegate=amqp://admin@127.0.0.1:5672/, localPort=51918], acknowledgeMode=MANUAL local queue size=0
+2025-12-30T02:12:09.090+08:00 ERROR 96146 --- [booklore-api] [ 127.0.0.1:5672] o.s.a.r.c.CachingConnectionFactory       : Shutdown Signal: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+2025-12-30T02:12:09.818+08:00  WARN 96146 --- [booklore-api] [tContainer#0-20] o.s.a.r.l.SimpleMessageListenerContainer : Consumer raised exception, processing can restart if the connection factory supports it
+
+com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:528) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:349) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:193) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:125) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:761) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.access$400(AMQConnection.java:48) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:688) ~[amqp-client-5.25.0.jar:5.25.0]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2025-12-30T02:12:09.819+08:00  INFO 96146 --- [booklore-api] [tContainer#0-20] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@470473ae: tags=[[amq.ctag-CpuVbUvu4bA8Qiz6AN9JZg]], channel=Cached Rabbit Channel: AMQChannel(amqp://admin@127.0.0.1:5672/,4), conn: Proxy@782d675e Shared Rabbit Connection: SimpleConnection@18d9ba1 [delegate=amqp://admin@127.0.0.1:5672/, localPort=51918], acknowledgeMode=MANUAL local queue size=0
+2025-12-30T02:58:22.934+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=17m50s594ms).
+2025-12-30T02:59:31.283+08:00 ERROR 96146 --- [booklore-api] [ 127.0.0.1:5672] o.s.a.r.c.CachingConnectionFactory       : Shutdown Signal: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+2025-12-30T02:59:31.936+08:00  WARN 96146 --- [booklore-api] [tContainer#0-21] o.s.a.r.l.SimpleMessageListenerContainer : Consumer raised exception, processing can restart if the connection factory supports it
+
+com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:528) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:349) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:193) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:125) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:761) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.access$400(AMQConnection.java:48) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:688) ~[amqp-client-5.25.0.jar:5.25.0]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2025-12-30T02:59:31.938+08:00  INFO 96146 --- [booklore-api] [tContainer#0-21] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@4784d2e5: tags=[[amq.ctag-DoNLr6MdGQvhmBVaIgY-gw]], channel=Cached Rabbit Channel: AMQChannel(amqp://admin@127.0.0.1:5672/,4), conn: Proxy@782d675e Shared Rabbit Connection: SimpleConnection@18d9ba1 [delegate=amqp://admin@127.0.0.1:5672/, localPort=51918], acknowledgeMode=MANUAL local queue size=0
+2025-12-30T03:29:32.801+08:00 ERROR 96146 --- [booklore-api] [ 127.0.0.1:5672] o.s.a.r.c.CachingConnectionFactory       : Shutdown Signal: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+2025-12-30T03:29:33.425+08:00  WARN 96146 --- [booklore-api] [tContainer#0-22] o.s.a.r.l.SimpleMessageListenerContainer : Consumer raised exception, processing can restart if the connection factory supports it
+
+com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:528) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:349) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:193) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:125) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:761) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.access$400(AMQConnection.java:48) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:688) ~[amqp-client-5.25.0.jar:5.25.0]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2025-12-30T03:29:33.428+08:00  INFO 96146 --- [booklore-api] [tContainer#0-22] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@ffe6e6e: tags=[[amq.ctag-Fh2lU0ZU6s3vEiHw47UbSg]], channel=Cached Rabbit Channel: AMQChannel(amqp://admin@127.0.0.1:5672/,4), conn: Proxy@782d675e Shared Rabbit Connection: SimpleConnection@18d9ba1 [delegate=amqp://admin@127.0.0.1:5672/, localPort=51918], acknowledgeMode=MANUAL local queue size=0
+2025-12-30T04:08:07.334+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m43s571ms).
+2025-12-30T04:08:47.883+08:00 ERROR 96146 --- [booklore-api] [ 127.0.0.1:5672] o.s.a.r.c.CachingConnectionFactory       : Shutdown Signal: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+2025-12-30T04:08:48.534+08:00  WARN 96146 --- [booklore-api] [tContainer#0-23] o.s.a.r.l.SimpleMessageListenerContainer : Consumer raised exception, processing can restart if the connection factory supports it
+
+com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:528) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:349) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:193) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:125) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:761) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.access$400(AMQConnection.java:48) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:688) ~[amqp-client-5.25.0.jar:5.25.0]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2025-12-30T04:08:48.539+08:00  INFO 96146 --- [booklore-api] [tContainer#0-23] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@20d42a6f: tags=[[amq.ctag-jeK2pKlnhnfTl1wtq5Irkw]], channel=Cached Rabbit Channel: AMQChannel(amqp://admin@127.0.0.1:5672/,4), conn: Proxy@782d675e Shared Rabbit Connection: SimpleConnection@18d9ba1 [delegate=amqp://admin@127.0.0.1:5672/, localPort=51918], acknowledgeMode=MANUAL local queue size=0
+2025-12-30T04:38:49.170+08:00 ERROR 96146 --- [booklore-api] [ 127.0.0.1:5672] o.s.a.r.c.CachingConnectionFactory       : Shutdown Signal: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+2025-12-30T04:38:49.361+08:00  WARN 96146 --- [booklore-api] [tContainer#0-24] o.s.a.r.l.SimpleMessageListenerContainer : Consumer raised exception, processing can restart if the connection factory supports it
+
+com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:528) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:349) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:193) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:125) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:761) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.access$400(AMQConnection.java:48) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:688) ~[amqp-client-5.25.0.jar:5.25.0]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2025-12-30T04:38:49.365+08:00  INFO 96146 --- [booklore-api] [tContainer#0-24] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@63d3f4a1: tags=[[amq.ctag-6DRaUsY8gKku2NF1oEUdlQ]], channel=Cached Rabbit Channel: AMQChannel(amqp://admin@127.0.0.1:5672/,4), conn: Proxy@782d675e Shared Rabbit Connection: SimpleConnection@18d9ba1 [delegate=amqp://admin@127.0.0.1:5672/, localPort=51918], acknowledgeMode=MANUAL local queue size=0
+2025-12-30T05:08:50.045+08:00 ERROR 96146 --- [booklore-api] [ 127.0.0.1:5672] o.s.a.r.c.CachingConnectionFactory       : Shutdown Signal: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+2025-12-30T05:08:50.124+08:00  WARN 96146 --- [booklore-api] [tContainer#0-25] o.s.a.r.l.SimpleMessageListenerContainer : Consumer raised exception, processing can restart if the connection factory supports it
+
+com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:528) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:349) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:193) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:125) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:761) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.access$400(AMQConnection.java:48) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:688) ~[amqp-client-5.25.0.jar:5.25.0]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2025-12-30T05:08:50.132+08:00  INFO 96146 --- [booklore-api] [tContainer#0-25] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@4b0699f7: tags=[[amq.ctag-E0rDI7-iZC4FCcRTC_qZYQ]], channel=Cached Rabbit Channel: AMQChannel(amqp://admin@127.0.0.1:5672/,4), conn: Proxy@782d675e Shared Rabbit Connection: SimpleConnection@18d9ba1 [delegate=amqp://admin@127.0.0.1:5672/, localPort=51918], acknowledgeMode=MANUAL local queue size=0
+2025-12-30T05:24:23.688+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m45s514ms).
+2025-12-30T05:41:06.373+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m12s677ms).
+2025-12-30T05:58:47.709+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m11s308ms).
+2025-12-30T06:08:52.603+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=7m4s851ms).
+2025-12-30T06:32:06.362+08:00 ERROR 96146 --- [booklore-api] [ 127.0.0.1:5672] o.s.a.r.c.CachingConnectionFactory       : Shutdown Signal: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+2025-12-30T06:32:07.264+08:00  WARN 96146 --- [booklore-api] [tContainer#0-26] o.s.a.r.l.SimpleMessageListenerContainer : Consumer raised exception, processing can restart if the connection factory supports it
+
+com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:528) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:349) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:193) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:125) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:761) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.access$400(AMQConnection.java:48) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:688) ~[amqp-client-5.25.0.jar:5.25.0]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2025-12-30T06:32:07.267+08:00  INFO 96146 --- [booklore-api] [tContainer#0-26] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@2e918ef2: tags=[[amq.ctag--GnvjO8y54Dnnu1LM4kMOg]], channel=Cached Rabbit Channel: AMQChannel(amqp://admin@127.0.0.1:5672/,4), conn: Proxy@782d675e Shared Rabbit Connection: SimpleConnection@18d9ba1 [delegate=amqp://admin@127.0.0.1:5672/, localPort=51918], acknowledgeMode=MANUAL local queue size=0
+2025-12-30T07:02:08.514+08:00 ERROR 96146 --- [booklore-api] [ 127.0.0.1:5672] o.s.a.r.c.CachingConnectionFactory       : Shutdown Signal: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+2025-12-30T07:02:08.871+08:00  WARN 96146 --- [booklore-api] [tContainer#0-27] o.s.a.r.l.SimpleMessageListenerContainer : Consumer raised exception, processing can restart if the connection factory supports it
+
+com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:528) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:349) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:193) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:125) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:761) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.access$400(AMQConnection.java:48) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:688) ~[amqp-client-5.25.0.jar:5.25.0]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2025-12-30T07:02:08.873+08:00  INFO 96146 --- [booklore-api] [tContainer#0-27] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@14e1e098: tags=[[amq.ctag-vXlqkH3F3nDP3GfpSu18Ww]], channel=Cached Rabbit Channel: AMQChannel(amqp://admin@127.0.0.1:5672/,4), conn: Proxy@782d675e Shared Rabbit Connection: SimpleConnection@18d9ba1 [delegate=amqp://admin@127.0.0.1:5672/, localPort=51918], acknowledgeMode=MANUAL local queue size=0
+2025-12-30T07:10:18.296+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=54s882ms).
+2025-12-30T07:32:34.684+08:00 ERROR 96146 --- [booklore-api] [ 127.0.0.1:5672] o.s.a.r.c.CachingConnectionFactory       : Shutdown Signal: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+2025-12-30T07:32:35.211+08:00  WARN 96146 --- [booklore-api] [tContainer#0-28] o.s.a.r.l.SimpleMessageListenerContainer : Consumer raised exception, processing can restart if the connection factory supports it
+
+com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:528) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:349) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:193) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:125) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:761) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.access$400(AMQConnection.java:48) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:688) ~[amqp-client-5.25.0.jar:5.25.0]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2025-12-30T07:32:35.213+08:00  INFO 96146 --- [booklore-api] [tContainer#0-28] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@47cc8627: tags=[[amq.ctag-QEQYHwv4oIkf0sLjHY-pYw]], channel=Cached Rabbit Channel: AMQChannel(amqp://admin@127.0.0.1:5672/,4), conn: Proxy@782d675e Shared Rabbit Connection: SimpleConnection@18d9ba1 [delegate=amqp://admin@127.0.0.1:5672/, localPort=51918], acknowledgeMode=MANUAL local queue size=0
+2025-12-30T08:26:41.821+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=35m23s74ms).
+2025-12-30T09:13:04.827+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=46m23s7ms).
+2025-12-30T10:11:13.077+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=58m8s250ms).
+2025-12-30T10:44:04.721+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=32m51s644ms).
+2025-12-30T11:35:32.939+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=51m28s218ms).
+2025-12-30T12:31:04.021+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=55m31s81ms).
+2025-12-30T13:32:06.216+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h1m2s130ms).
+2025-12-30T14:32:19.598+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h13s448ms).
+2025-12-30T16:04:04.385+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h31m44s787ms).
+2025-12-30T16:35:05.310+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=31m925ms).
+2025-12-30T16:42:51.861+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=7m46s550ms).
+2025-12-30T16:56:45.766+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=13m23s904ms).
+2025-12-30T16:57:49.197+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m3s431ms).
+2025-12-30T16:58:44.401+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=55s204ms).
+2025-12-30T16:59:40.980+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=56s579ms).
+2025-12-30T17:03:14.668+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3m2s910ms).
+2025-12-30T17:06:28.647+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3m13s978ms).
+2025-12-30T17:07:39.367+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m10s721ms).
+2025-12-30T17:09:00.652+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m21s285ms).
+2025-12-30T17:09:52.354+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=51s702ms).
+2025-12-30T17:11:19.651+08:00 ERROR 96146 --- [booklore-api] [ 127.0.0.1:5672] o.s.a.r.c.CachingConnectionFactory       : Shutdown Signal: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+2025-12-30T17:11:19.701+08:00  WARN 96146 --- [booklore-api] [tContainer#0-29] o.s.a.r.l.SimpleMessageListenerContainer : Consumer raised exception, processing can restart if the connection factory supports it
+
+com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - delivery acknowledgement on channel 4 timed out. Timeout value used: 1800000 ms. This timeout value can be configured, see consumers doc guide to learn more, class-id=0, method-id=0)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:528) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:349) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:193) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:125) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:761) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection.access$400(AMQConnection.java:48) ~[amqp-client-5.25.0.jar:5.25.0]
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:688) ~[amqp-client-5.25.0.jar:5.25.0]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2025-12-30T17:11:19.707+08:00  INFO 96146 --- [booklore-api] [tContainer#0-29] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@37737330: tags=[[amq.ctag-lkxCWEXZKJ5vK21CTaOy5g]], channel=Cached Rabbit Channel: AMQChannel(amqp://admin@127.0.0.1:5672/,4), conn: Proxy@782d675e Shared Rabbit Connection: SimpleConnection@18d9ba1 [delegate=amqp://admin@127.0.0.1:5672/, localPort=51918], acknowledgeMode=MANUAL local queue size=0
+2025-12-30T17:11:52.900+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m546ms).
+2025-12-30T17:13:07.972+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m15s72ms).
+2025-12-30T17:18:11.777+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5m3s805ms).
+2025-12-30T17:19:30.830+08:00  WARN 96146 --- [booklore-api] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m19s52ms).

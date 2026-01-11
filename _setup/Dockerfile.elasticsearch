@@ -1,0 +1,13 @@
+FROM docker.elastic.co/elasticsearch/elasticsearch:8.18.1
+
+# 安装 IK 中文分词插件
+# 注意：如果 8.18.1 版本不存在，可以尝试使用 8.18.0 或最新可用版本
+RUN bin/elasticsearch-plugin install --batch https://github.com/infinilabs/analysis-ik/releases/download/v8.18.0/elasticsearch-analysis-ik-8.18.0.zip || \
+    bin/elasticsearch-plugin install --batch https://github.com/infinilabs/analysis-ik/releases/download/v8.17.0/elasticsearch-analysis-ik-8.17.0.zip || \
+    echo "IK plugin installation failed, will try manual installation"
+
+# 如果自动安装失败，可以手动下载并安装
+# RUN curl -L https://github.com/infinilabs/analysis-ik/releases/download/v8.18.0/elasticsearch-analysis-ik-8.18.0.zip -o /tmp/ik.zip && \
+#     bin/elasticsearch-plugin install --batch file:///tmp/ik.zip && \
+#     rm /tmp/ik.zip
+
